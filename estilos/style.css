@@ -10,7 +10,11 @@ h1 {
     color: blue;
 }
 h2 {
-color: aqua;
+color: rgb(111, 0, 255);
+
+}
+img.lado {
+float: right;
 
 }
 
@@ -21,5 +25,5 @@ width: 500px;
 margin: auto;
 padding: 10px;
 box-shadow: 3px 3px 5px rgba(12, 170, 60, 0.473);
-
 }
+
